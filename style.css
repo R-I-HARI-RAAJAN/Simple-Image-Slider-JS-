@@ -1,0 +1,38 @@
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.slider {
+  position: relative;
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.slider img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50px;
+}
+
+.buttons {
+  text-align: center;
+  margin-top: 10px;
+  bottom: 5px;
+}
+
+button {
+  font-size: 20px;
+  padding: 10px;
+  margin: 0 10px;
+  cursor: pointer;
+  background: #444;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+}
